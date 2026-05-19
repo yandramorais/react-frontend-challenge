@@ -1,0 +1,1 @@
+export { MovieDetailCard } from './MovieDetailCard';
